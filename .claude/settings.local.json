@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(gh repo view nonstop513/Champion-Dunk 2>&1)",
+      "PowerShell(Get-ChildItem \"D:\\\\IGame\\\\決勝灌籃\\\\舊版本\" -Recurse -Force | Where-Object { $_.Name -eq \".git\" } | Select-Object FullName)",
+      "PowerShell(Test-Path \"D:\\\\IGame\\\\決勝灌籃\\\\舊版本\\\\.git\"; \\(Get-Item \"D:\\\\IGame\\\\決勝灌籃\\\\舊版本\\\\.git\" -Force\\).Attributes)"
+    ]
+  }
+}
